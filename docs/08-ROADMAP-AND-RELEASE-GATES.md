@@ -23,6 +23,17 @@ Use fictional tenant C1, engagement E1, a PHP Tier 3 service and a non-spending 
 | 4 | Delay an older failure event, simulate a lost Drive response, and compare platform settings and approvals to step 2. | I2 remains paid. Existing folder marker resolves the operation. Same V1, two signatures, no platform writes from billing and zero spend. |
 | 5 | In a separate case, change a budget on a copy of the manifest. Test an unrelated client identity and an offboarded contractor. | V2 requires fresh approvals. Both actors are denied access outside their grants. Attach redacted evidence and record any discrepancy for rerun. |
 
+## Four-Sprint Zero-Cost Build Plan (Gate 5 & Gate 6 · Deferred Until Gates 1–4 Pass)
+
+**Strict Gate Rule:** Do **not** initialize `package.json`, `.env` files, `supabase/migrations/`, or Next.js `src/` code until Gates 1–4 have dated founder sign-off. Once Gate 5 is released, execute the portal build across four focused sprints adhering to the [zero-fixed-cost guardrails](07-TECH-STACK-AND-TOOLING-RESEARCH.md#zero-fixed-cost-architecture-guardrails-0month-fixed-stack):
+
+| Sprint | Target Gate & Window | Scope & Deliverables | Key Architecture & RLS Constraints |
+|---|---|---|---|
+| **Sprint 1** | **Gate 5** · Days 1–3 | Public landing page + Dual-Track Package Selector (Track A Micro `₱499–₱9,999/mo` + Track B SMB `₱4,900–₱55,000/mo`) + dual CTA (`Pay & Start Now` vs. `Chat on Messenger/WhatsApp First`). | Standard vendor-neutral Next.js App Router + Tailwind; prices and scopes match [the price book](02-PRICING-AND-SCOPE-MATRIX.md) identically. |
+| **Sprint 2** | **Gate 5** · Days 4–7 | Supabase Postgres schema (`clients`, `contacts`, `client_memberships`, `engagements`, `service_periods`, `orders`, `invoices`, `webhook_inbox`, plus supporting Gate 5 ledger/approval/provisioning tables) + Adaptive Guided Intake Wizard + PayMongo/HitPay Hosted Checkout & idempotent `payment.paid` webhook + `/api/health` keep-alive & Resend/Gmail receipt emails. | Deduplicate webhooks and payment attempts independently of event IDs; reuse existing `engagement_id` and Drive root on renewals; store Drive URLs only (zero Supabase video storage). |
+| **Sprint 3** | **Gate 5 / 6** · Days 8–12 | Role-separated portals:<br>• `/portal` — Magic Link client view with Google Drive deliverables & consolidated revision form.<br>• `/admin` — Founder QA sign-off (`launch_versions`, `qa_checks`, `qa_approvals`) & one-click Renewal Invoice generator.<br>• `/pod` — Contractor staging view. | Enforced by **Supabase RLS**: `/pod` hides all pricing, margin, invoice, and finance tables; `/portal` isolates tenant rows and blocks unverified client exports; `/admin` requires founder role for production import/QA/billing writes. |
+| **Sprint 4** | **Gate 6** · Days 13–15 | Slack webhook alerts (`#founder-ops` and `#intake-and-alerts`, mapped to the restricted pod channels in [07](07-TECH-STACK-AND-TOOLING-RESEARCH.md#pod-coordination)) + Day-0 vs. Day-30/60/90 Before-and-After ROI Scorecard. | Scorecard queries filtered strictly by `campaign_ownership_ledger` native IDs and effective ownership dates; store/CRM outcomes separated from platform ROAS; deploy commercially on Cloudflare Pages/Workers (\$0–\$5/mo). |
+
 ## Three pilot automations in priority order
 
 | Priority | Inputs → output | Success measure |

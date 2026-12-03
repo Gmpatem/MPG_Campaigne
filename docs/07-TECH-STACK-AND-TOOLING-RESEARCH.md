@@ -12,7 +12,16 @@
 | Website tracking | Founder 1 selects a client-owned native integration, GTM server-side (Stape/Cloud Run) or a future direct Node.js Meta CAPI sender. Use one server sender per event/destination. | TrackingDestination routes by installation and environment. Test Events, GA4 diagnostics and the client's store/CRM provide independent evidence. Local chat and Maps need native action tests. |
 | SEO | GSC for property and query evidence, Screaming Frog for scoped crawl, Lighthouse for lab performance, Ahrefs Webmaster Tools for verified-site research. | Preserve baseline and dated follow-ups. Use the 500-URL free crawl limit in scope estimates. [Crawler limits](https://www.screamingfrog.co.uk/seo-spider/pricing/) |
 | Files and reporting | Founder 1 maintains private registers, client-specific Drive folders and approved reporting exports. Looker Studio may read a client-scoped source after an access test. | WorkspaceProvisioner reconciles folder IDs, inherited grants and verified recipients. ChannelAdapter stores native IDs, ownership periods and observed state. |
-| Future portal | After Gate 5 approval, Next.js App Router, TypeScript, Tailwind, Vercel and Supabase/Postgres with RLS. | Start with finance/entitlements and founder evidence. Expose client views after tenant and recovery tests. Defer workers, USD and new channels to their validated gates. |
+| Future portal | After Gate 5 approval, standard Next.js App Router, TypeScript, Tailwind and Supabase/Postgres with RLS. Prototype non-commercially on Vercel Hobby; deploy commercial production to Cloudflare Pages/Workers (\$0–\$5/mo flat) or a single revenue-funded Vercel Pro seat. | Start with finance/entitlements and founder evidence. Expose client views after tenant and recovery tests. Defer workers, USD and new channels to their validated gates. |
+
+## Zero-Fixed-Cost Architecture Guardrails (\$0/Month Fixed Stack)
+
+Before writing any application code or provisioning cloud resources at Gate 5, all engineering decisions must enforce these four cost-protection rules:
+
+1. **Zero Video/Media Storage in Supabase or Web Host:** Never upload raw or exported video files to Supabase Storage (1 GB free cap) or serve media through Vercel/Cloudflare bandwidth. Store only **Google Drive folder/file URLs** and lightweight metadata (`workspace_items`, `deliverables`) in Postgres.
+2. **Commercial Hosting Portability (Cloudflare Pages / Workers vs. Vercel):** Keep the Next.js App Router codebase 100% standard and vendor-neutral (avoid proprietary platform lock-in). Use Vercel Hobby strictly for non-commercial prototyping, and deploy commercial production to **Cloudflare Pages/Workers** (\$0–\$5/mo flat, unlimited bandwidth, zero per-seat founder fees) or a single Vercel Pro seat only after client revenue covers it.
+3. **Zero-Cost Direct Meta CAPI:** Fire server-side Meta Conversions API (`POST` to Graph API with SHA-256 hashed PII + `fbp`/`fbc` + `event_id`) directly from our Next.js API routes (\$0/mo) rather than paying \$20–\$50/mo for third-party GTM server hosting until a Track B client explicitly funds dedicated container hosting in Tier 2 or Tier 3.
+4. **Database Keep-Alive & Free Transactional Email:** Include a free GitHub Actions scheduled ping (`/api/health` every 3 days) to prevent Supabase Free 7-day inactivity pauses, and use **Resend Free** (3,000 emails/month) or **Gmail SMTP** for automated payment receipts, intake confirmations, and onboarding alerts.
 
 ## Pod coordination
 
