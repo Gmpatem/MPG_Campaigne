@@ -1,115 +1,58 @@
-# 02 — Pricing & Scope Matrix
+# 02 · PHP price book and scope
 
-**Classification:** Founder-Only Commercial & Scope Governance  
-**Primary Owners:** Tech Founder 1 & Tech Founder 2
+**Founder finance and sales reference.** Sell the smallest package that fits the destination. Prices below cover agency services. Clients fund all media directly in their own ad accounts.
 
----
+## Track A · Micro and local businesses
 
-## 1. Service Tier Comparison Matrix
+| Package | Client price | Included work and delivery boundary |
+|---|---:|---|
+| Starter 0 · Local Checkup & Action Plan | ₱499 once | 20-minute FB Page/Google Maps audit and three local promo ideas. Credit the full fee once toward a same-track package purchased within seven days. |
+| Pack 1 · Sulit DIY Promo Video Pack | ₱2,499 once | One core video, two hooks in 9:16 and 4:5 (four exports), local-dialect captions, Facebook post/ad copy and one-page DIY launch PDF. One consolidated revision round. |
+| Pack 2 · Local Customer Launch | ₱5,999 once | Two promo videos, 3–5 km local targeting, Click-to-Messenger setup, existing Google Business Profile/Maps optimization, ten checks signed by both founders and day-7 pacing review. |
+| Pack 3 · Monthly Neighborhood Growth Partner | ₱9,999/month | Four fresh promo videos per month, ongoing local-radius ads, weekly Maps optimization and weekly Messenger/walk-in summary. Cancel anytime to stop future periods. |
 
-| Dimension | Tier 1: Video Ad Creative Pack | Tier 2: Creative + Full Ad Ops Launch | Tier 3: Monthly Growth Retainer |
-| :--- | :--- | :--- | :--- |
-| **Engagement Model** | One-Time Project | One-Time Launch Setup | Monthly Recurring Subscription |
-| **Baseline Rate Card (USD / PHP)** | **\$1,250** *(or PHP equivalent)* | **\$2,750** *(or PHP equivalent)* | **\$3,500 / month** *(or PHP equiv.; 3-mo min)* |
-| **Target Client Profile** | Brands with in-house media buyers needing high-converting video assets ready to upload | Brands launching paid social from scratch or fixing broken tracking & ad account structure | Scaling brands needing continuous creative hook testing, weekly ad optimization, & SEO growth |
-| **Video Ad Deliverables** | 1 Core Concept x **3 Hook Variations** (3 final ads) | 1 Core Concept x **3 Hook Variations** (3 final ads) | **4 New Hook/Concept Variations / month** + winning iteration cuts |
-| **Aspect Ratio Exports** | `9:16` (Reels/Stories/TikTok), `1:1` (Feed), `16:9` (YouTube/In-Stream) — **9 total video files** | `9:16`, `1:1`, `16:9` — **9 total video files** | `9:16`, `1:1`, `16:9` for every monthly concept |
-| **Ad Copy & Hook Angles** | 3 hook scripts + matching primary text & headline sheet | 3 hook scripts + full campaign/ad set/ad copy matrix | Ongoing weekly copy angles & hook script testing |
-| **UTM & Naming Links** | Pre-built static UTM links matching agency taxonomy | Dynamic UTM strings + full Campaign/Ad Set/Ad taxonomy build | Ongoing taxonomy enforcement across all tests |
-| **Tracking & Infra (Pixel/CAPI)** | Not included (DIY) | **Included:** Meta Pixel + CAPI `event_id` deduplication, Google Tag, Domain Verification | **Included:** Continuous EMQ monitoring, CAPI health checks, & conversion validation |
-| **Campaign Trafficking & QA** | Not included — **1-Page DIY Upload & Launch Guide** provided | **Included:** Full campaign build (PAUSED) + Dual-Founder **10-Point QA** + **72h Pacing Check** | **Included:** Continuous trafficking, weekly **3-Layer Diagnostic Scorecard**, bid/budget pacing |
-| **Technical & On-Page SEO** | Not included | Not included | **Included:** Monthly Technical SEO audit/fixes + search-intent landing page refinements |
-| **Lifecycle Terminal Stage** | `4_QA_AND_HANDOFF` | `5_LIVE_AND_OPTIMIZE` *(closes after 72h check)* | `5_LIVE_AND_OPTIMIZE` *(continuous monthly loop)* |
+| Local add-on | Price | Scope |
+|---|---:|---|
+| Extra hook/menu cut | ₱1,200 | One additional edit using supplied footage. |
+| Full Google Maps/GBP setup | ₱2,500 once | Initial profile setup and verification assistance. Platform controls verification. |
+| Ordering/menu landing page | ₱4,500 once | One page with Pixel/CAPI for an agreed action. Capture consent, access and a separate web baseline. This can lead to a Track B upgrade. |
 
----
+## Track B · Growth and e-commerce SMBs
 
-## 2. Detailed Tier Breakdowns
+| Package | Client price | Included work and delivery boundary |
+|---|---:|---|
+| Tier 0 · Growth & Tracking Diagnostic | ₱4,900 once | 60-minute recorded audit, diagnostic scorecard and 30-day roadmap. Credit the full fee once toward a same-track package purchased within seven days. |
+| Tier 1 · DIY Video Ad Creative Pack | ₱18,000 once | Three hooks in 9:16, 1:1 and 16:9 (nine exports), copy matrix, tagged URLs and one-page DIY launch PDF. Two consolidated revision rounds. An authorized extra round costs ₱2,500. |
+| Tier 2 · Creative + Full Ad Ops Launch | ₱38,000 once | Tier 1 plus one platform and one primary event. For Meta web, browser Pixel plus one server CAPI sender and event-ID deduplication. For Google, validate the purchased conversion action. Dual-founder QA, 72-hour pacing and day-14 handover. Second platform +₱12,000. |
+| Tier 3 · Monthly Growth Retainer | ₱55,000/month | Up to two platforms, four new hook variations/month, weekly diagnostics, technical SEO up to 500 URLs and up to four priority money pages/month. Covers up to ₱250,000 monthly client ad spend. Recommend a three-month minimum and record the actual signed term. |
 
-### Tier 1 — Video Ad Creative Pack (DIY Asset Delivery)
-- **Purpose:** Deliver plug-and-play, direct-response video creative engineered for paid social without agency media-buying management.
-- **Exact Deliverables:**
-  1. Direct-response script & creative brief covering **1 core angle with 3 distinct 3-second hook variations** (`H01` Problem/Pain, `H02` Social Proof/Outcome, `H03` Curiosity/Pattern Interrupt).
-  2. Professionally edited video files exported in **three native aspect ratios** (`9:16`, `1:1`, `16:9`) = **9 MP4 files** (H.264, 1080p, loudness normalized to -14 LUFS, burned-in captions).
-  3. **Pre-built UTM links** formatted to agency taxonomy for each ad variation.
-  4. **1-Page DIY Video Ad Upload & Launch Guide** (see [docs/05-CLIENT-ONBOARDING-TEMPLATES.md](05-CLIENT-ONBOARDING-TEMPLATES.md#3-tier-1-diy-video-ad-upload--launch-guide)).
-- **Exclusions:** No ad account access, no Pixel/CAPI installation, no campaign trafficking, no post-launch optimization.
+Pack 1 includes one revision. Other video scopes include up to two consolidated rounds per pack or paid monthly batch. Changes outside the original brief require a written price and acceptance. Paid extra rounds are separate orders. Diagnostic credit references the original paid invoice, qualification date and redemption order. Show the credit explicitly on checkout and assess the resulting cash margin.
 
-### Tier 2 — Creative + Full Ad Ops Launch (One-Time Setup)
-- **Purpose:** Eliminate technical attribution leaks and launch errors by pairing Tier 1 creative with bulletproof tracking and a QA-verified campaign launch.
-- **Exact Deliverables:**
-  1. **Everything in Tier 1** (3 hook variations x 3 ratios, copy matrix, UTMs).
-  2. **Tracking & Attribution Infrastructure:** Client-side Pixel + server-side Conversions API (CAPI) setup with `event_id` deduplication verified (`EMQ >= 7.0`), plus domain verification in Meta Business Portfolio.
-  3. **Campaign Architecture & Trafficking:** Audience research, Campaign/Ad Set/Ad creation following exact naming formulas, drafted in `PAUSED` state.
-  4. **10-Point Pre-Launch QA Sign-Off:** Joint review by Tech Founder 1 and Tech Founder 2 before activating spend.
-  5. **72-Hour Post-Launch Pacing Check:** Audit of spend pacing, CPM, CAPI deduplication firing on live traffic, and early diagnostic flags at T+72 hours, followed by clean handoff to the client's team.
+## Unit economics
 
-### Tier 3 — Monthly Growth Retainer (Ad Ops + SEO)
-- **Purpose:** Compound paid acquisition and organic conversion efficiency every month through iterative creative testing, telemetry-driven optimization, and landing page/SEO engineering.
-- **Exact Deliverables:**
-  1. **Ongoing Creative Testing:** 4 new video hook/concept deliverables per month (exported in `9:16`, `1:1`, `16:9`) targeting weak creative metrics (`Thumbstop < 25%` or `Link CTR < 1%`).
-  2. **Weekly Diagnostic Optimization:** Weekly **3-Layer Diagnostic Scorecard** (Delivery Health -> Creative Resonance -> Business Outcomes) delivered every Monday/Tuesday with concrete budget, audience, and creative actions.
-  3. **Monthly Technical SEO Maintenance:** Continuous Google Search Console monitoring, crawl/index hygiene, Core Web Vitals checks, JSON-LD schema updates, and internal linking enhancements.
-  4. **Search-Intent Landing Page Refinement:** Translating winning high-CTR paid social hooks into on-page H1s, subheads, proof blocks, and conversion-rate elements (see [docs/04-SOP-SEO-REFINEMENT.md](04-SOP-SEO-REFINEMENT.md)).
+PHP estimates per sale or monthly service period. Contribution = price less estimated cash cost. Contractor payout is already included in cash cost. Margin = contribution / price, rounded to the nearest percent. These estimates exclude founder labor, overhead and any sale-specific credit or refund.
 
----
+| Package | Price | Contractor | Other cash cost | Total cash cost | Contribution | Margin |
+|---|---:|---:|---:|---:|---:|---:|
+| A Starter 0 | ₱499 | ₱0 | ₱35 | ₱35 | ₱464 | 93% |
+| A Pack 1 | ₱2,499 | ₱600 | ₱80 | ₱680 | ₱1,819 | 73% |
+| A Pack 2 | ₱5,999 | ₱1,500 | ₱200 | ₱1,700 | ₱4,299 | 72% |
+| A Pack 3 | ₱9,999 | ₱3,000 | ₱350 | ₱3,350 | ₱6,649 | 66% |
+| B Tier 0 | ₱4,900 | ₱0 | ₱290 | ₱290 | ₱4,610 | 94% |
+| B Tier 1 | ₱18,000 | ₱4,500 | ₱800 | ₱5,300 | ₱12,700 | 71% |
+| B Tier 2 | ₱38,000 | ₱10,000 | ₱1,920 | ₱11,920 | ₱26,080 | 69% |
+| B Tier 3 | ₱55,000 | ₱16,000 | ₱2,740 | ₱18,740 | ₱36,260 | 66% |
 
-## 3. Scope Guardrails & Commercial Rules
+Record actual gateway costs, any applicable taxes on fees, founder hours, editing, hosting and support separately. Re-cost before accepting out-of-scope work. The ₱2,000 contractor extra hook/copy set in the agreement is a distinct authorized assignment. Do not automatically commission that set against a ₱1,200 local cut.
 
-### 3.1 Revision Policy (Strict 2-Round Cap)
-- Every video deliverable includes **a maximum of 2 revision rounds**.
-- **Included in a revision round:** Caption corrections, pacing adjustments, music/SFX volume tweaks, CTA end-card swaps, or substituting existing B-roll within the approved script.
-- **Not included (billed as a new concept / change order):** Changing the core product offer, re-writing the approved script after editing begins, or requesting a 4th hook variation outside the 3-hook scope.
-- Revision feedback must be consolidated into a single timestamped list per round.
+## Checkout terms and ad policy
 
-### 3.2 Ad Spend & Billing Boundary
-- **100% of media ad spend is paid directly on the client's own credit/debit card** attached to the client's Meta Ad Account / Google Ads CID.
-- MPG_Campaigne **never** fronts media spend, holds client ad spend in escrow, or marks up platform ad spend.
-- Agency fees cover creative production, technical infrastructure, Ad Ops management, and SEO services only.
-- If a client's payment method fails in Meta/Google Ads, paused delivery does not extend monthly retainer billing cycles.
+Record scope, deliverable count, revision allowance, destinations, order reference, currency, credit, media cap, approver, payment due date and cancellation terms before issuing the link. Explain the service fee is non-refundable once production starts, subject to applicable rights and remedies. Record the client’s acceptance and start time. Review ad claims, rights to footage/music, restricted categories and platform policy before accepting production. Escalate unsupported claims to the client for substantiation or revision.
 
-### 3.3 Turnaround SLAs
+For managed retainers, agree at checkout whether the founder may pause the listed MPG-managed campaigns at expiry of paid coverage, or the client takes over their monitoring. Record the exact effective time, account, campaign IDs and named contact. On past_due, notify the contact, hold new agency work, reconcile retries and execute only that recorded instruction at the agreed time. Without pause authority, notify the owner that platform spend may continue and request direction. Billing events never change ads automatically. Never float media or top up a client account.
 
-| Milestone / Action | SLA Window | Responsible Owner(s) | Clock Starts When |
-| :--- | :--- | :--- | :--- |
-| **Onboarding Kickoff & Partner Access Request** | **< 24 hours** (1 business day) | Tech Founder 1 | Payment webhook (`payment.paid`) + intake form completed |
-| **Tracking Audit / Pixel + CAPI Setup (T2/T3)** | **3 business days** | Tech Founder 1 | Partner Access + CMS/DNS access verified |
-| **Hook Angles, Scripts & Copy Matrix** | **2 business days (48 hours)** | Digital Marketing Lead | Intake + raw brand/product assets received |
-| **First Video Cut (`9:16`, `1:1`, `16:9`)** | **4 business days** | Tech Founder 2 | Script approved + raw footage received |
-| **Video Revision Turnaround (Rounds 1 & 2)** | **2 business days (48 hours)** | Tech Founder 2 | Consolidated timestamped client feedback received |
-| **Campaign Trafficking + 10-Point QA (T2/T3)** | **2 business days (48 hours)** | Marketing Lead -> F1 + F2 | Final creative approved & CAPI verified |
-| **Post-Launch Pacing & Telemetry Check** | **T + 72 hours** | Tech Founder 1 + Marketing Lead | Campaign switched to `ACTIVE` |
-| **Weekly Diagnostic Scorecard (Tier 3)** | **Every Monday by 16:00 local** | Marketing Lead + Tech Founder 1 | Rolling 7-day live data window |
-| **Monthly Technical SEO & LP Refinement (Tier 3)** | **First 10 business days / month** | Tech Founder 1 + Founder 2 + Marketing Lead | Monthly retainer billing cycle clears |
+## Timing and international extension
 
-### 3.4 Out-of-Scope Change Orders
-Any request falling outside the purchased tier (e.g., full website rebuild from scratch, custom backend ERP integrations, raw studio product photography shoots, or >2 video revision rounds) requires a written Scope Add-On quote approved before work begins.
+Tracking review target is three business days after relevant access, first cut four business days after script approval and usable originals, revisions two business days from consolidated feedback, and managed QA two business days after final inputs. Record blockers and revised dates, using Philippine business days. The separate 72-hour feedback rule is in the client guide.
 
----
-
-## 4. Unit Economics & Margin Guardrail Formula
-
-Before locking final PHP and USD pricing bands during Pre-Code Validation Step 2 (see [docs/07-TECH-STACK-AND-TOOLING-RESEARCH.md](07-TECH-STACK-AND-TOOLING-RESEARCH.md)), all tiers must satisfy the agency gross margin guardrail:
-
-```text
-Gross Margin ($) = Tier Price - Gateway Fee (incl. 12% VAT) - Contractor Deliverable Payout
-Gross Margin (%) = (Gross Margin ($) / Tier Price) x 100
-```
-
-### 4.1 Gateway Fee Formula (PayMongo / HitPay Local Rails)
-For Philippine domestic payment rails (PayMongo / HitPay), published MDR percentages exclude 12% VAT on the gateway fee:
-```text
-Effective Gateway Fee = (Tier Price x Base_MDR% + Fixed_Fee) x 1.12
-```
-*(For HitPay Payment Links / Invoicing / Recurring Billing, add `+0.2%` to `Base_MDR%` prior to applying `x 1.12`.)*
-
-### 4.2 Baseline Margin Verification Table (USD Reference @ 12% VAT Intl Card vs. Local PHP Rail)
-Using contractor base payouts from [docs/06-CONTRACTOR-ROLE-AGREEMENT.md](06-CONTRACTOR-ROLE-AGREEMENT.md) and a **minimum target Gross Margin of `>= 60%`**:
-
-| Tier | Baseline Price | Payment Rail Example | Gateway Fee *(incl. 12% VAT)* | Contractor Deliverable Payout | Net Gross Margin | Margin % | Guardrail (`>= 60%`) |
-| :--- | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Tier 1** *(Creative Pack)* | **\$1,250** | Intl Card (~4.02% + \$0.25) x 1.12 | ~\$56.56 | \$200 *(Creative Strategy Pack)* | **\$993.44** | **79.5%** | **PASS** |
-| **Tier 1** *(PHP Equivalent)* | **₱70,000** *(est.)* | PayMongo QR Ph (~1.34% x 1.12 = 1.50%) | ~₱1,050.56 | ~₱11,200 *(equiv.)* | **₱57,749** | **82.5%** | **PASS** |
-| **Tier 2** *(Creative + Launch)* | **\$2,750** | Intl Card (~4.02% + \$0.25) x 1.12 | ~\$124.10 | \$450 *(Launch Execution Pack)* | **\$2,175.90** | **79.1%** | **PASS** |
-| **Tier 3** *(Monthly Retainer)* | **\$3,500 / mo** | Stripe / Intl Card (~2.9%–4.02%) | ~\$101.80–\$157.86 | \$750 / mo *(Monthly Execution)* | **\$2,592–\$2,648** | **74.1%–75.7%** | **PASS** |
-
-*Founder Rule:* Never discount a tier below a **60% gross margin floor** after gateway fees (including 12% VAT), contractor deliverable payouts, and server/GTM hosting overhead.
+For phase 2 only, use an indicative 2.5×–3× international multiplier on the PHP service base and divide by the documented PHP-per-USD quote rate to derive USD. Check FX, bank fees, tax treatment and founder capacity before issuing a binding quote. An eligible Stripe entity or verified business wire plugs into PaymentRailAdapter. Record billed, paid and settled currencies independently. V1 renewals use PHP invoices, hosted links and a manual reconciliation register.

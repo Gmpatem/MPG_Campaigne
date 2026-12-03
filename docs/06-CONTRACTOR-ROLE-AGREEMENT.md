@@ -1,68 +1,47 @@
-# 06 — Contractor Role & Scope Agreement (Digital Marketing Lead)
+# 06 · Digital Marketing Lead agreement
 
-**Classification:** Founder-Only HR / Legal Template *(Ready to Customize & Execute)*  
-**Role Covered:** Digital Marketing Lead (Assigned Execution Contractor)
+**Founder HR master.** Issue the agreement privately with the parties' legal names, effective date, authorized contacts and signatures. Store executed copies outside the repository.
 
----
+## 1. Engagement
 
-## Independent Contractor Role & Scope Agreement
+The agency engages the Digital Marketing Lead for assigned client deliverables as an independent contractor. Each assignment identifies the client code, package, due date and accepting founder. The contractor supplies their own equipment and handles their applicable taxes and expenses.
 
-This Role & Scope Agreement ("Agreement") is entered into as of **[EFFECTIVE DATE]** ("Effective Date") by and between **[AGENCY LEGAL NAME, e.g., MPG_Campaigne LLC]** ("Agency"), and **[CONTRACTOR FULL LEGAL NAME]** ("Contractor"), collectively referred to as the "Parties."
+## 2. Scope and production boundary
 
-### 1. Engagement & Independent Contractor Status
-Agency engages Contractor as an independent contractor to perform assigned digital marketing execution services for Agency's client engagements. Contractor is not an employee, partner, or legal agent of Agency and is solely responsible for all federal, state, and local taxes, insurance, and business expenses.
+Prepare scripts, hooks, captions, copy, targeting/exclusions, naming and destination mappings, keyword briefs and weekly diagnostic inputs. Deliver all trafficking work as a staging sheet or import bundle. Verify row counts, settings, placement previews and campaign references against the brief. Submit corrections to the founders in staging.
 
-### 2. Assigned Scope of Services
-For each assigned Client Engagement, Contractor shall execute the following deliverables in strict compliance with Agency SOPs (`docs/03-SOP-AD-OPS-AND-QA.md` and `docs/04-SOP-SEO-REFINEMENT.md`):
-1. **Direct-Response Ad Copywriting:** Primary text variations, headlines, descriptions, and CTA recommendations aligned to client brand voice and compliance rules.
-2. **Video Hook Angles & Scripts:** Hook concepts (`H01`–`H03+`), 3-second visual/audio hook directions, and full short-form direct-response scripts for handoff to Tech Founder 2 for editing.
-3. **Audience Research & Segmentation:** Documented targeting matrix (broad, lookalike, interest, and retargeting exclusion logic) formatted for Meta/Google Ads.
-4. **Campaign Trafficking (Draft Only):** Building Campaigns, Ad Sets, and Ads inside client ad accounts using exact Agency naming taxonomy (`[CLIENT]_[REGION]_[OBJECTIVE]_[AUDIENCE]_[YYYYMM]`) and mandatory 5-parameter UTM strings. **All campaigns MUST be saved in `PAUSED` state.** Contractor shall never activate live ad spend without written dual-founder sign-off on the 10-Point Pre-Launch QA Checklist.
-5. **On-Page Keyword & Search-Intent Briefs (Tier 3):** Keyword mapping, `<title>`/`<meta>` tags, H1/H2 structure, and landing page copy briefs connecting winning paid hooks to search intent.
-6. **Weekly Diagnostic Inputs (Tier 3):** Populating the weekly 3-Layer Diagnostic Scorecard data and recommending hook rotations by Monday 14:00 local time.
+Only founders import into production with campaign and ad sets PAUSED, approve the ten checks against a fixed launch version and authorize activation. The contractor has assigned client staging/workspace access only and receives minimized reports. Production ad writes, billing access, credentials, source repository access and publication of site changes are reserved for authorized founders.
 
-**Explicit Scope Exclusions:** Contractor shall not modify Agency codebase, database schemas/migrations, billing/Stripe accounts, client payment cards, or server-side CAPI configurations unless explicitly authorized in writing by Tech Founder 1.
+## 3. Delivery times
 
-### 3. Mandatory Turnaround SLAs
-Time is of the essence across client engagements. Contractor agrees to meet the following Service Level Agreements:
-- **Standard Deliverable SLA (48 Hours):** Copy/hook briefs, audience research matrices, campaign trafficking drafts, and on-page keyword briefs must be delivered within **48 business hours** of receiving a complete assignment brief and client assets.
-- **Urgent QA Fix / Revision SLA (24 Hours):** Corrections flagged during the 10-Point Pre-Launch QA review or client revision round must be resolved within **24 business hours**.
-- **Weekly Diagnostic Cadence:** Weekly scorecard inputs due every **Monday by 14:00** in Agency's agreed time zone.
-- **Communication Window:** Acknowledge new task assignments within **12 business hours**.
+Acknowledge assignments within 12 business hours. Return standard briefs, import drafts and keyword work within two business days of a complete brief and usable assets. Return urgent QA corrections within one business day. Submit assigned weekly diagnostics by Monday 14:00 Philippine time. Raise missing inputs immediately and record a new due date when the blocker clears.
 
-### 4. Compensation & Per-Deliverable / Per-Client Payout Structure
-Agency compensates Contractor based on completed, QA-accepted deliverables or active monthly client assignments per the schedule below *(customize dollar rates prior to signature)*:
+## 4. Dual-track contractor compensation
 
-| Engagement / Deliverable Unit | Payout Trigger | Standard Fee (USD) |
-| :--- | :--- | :--- |
-| **Tier 1 Creative Strategy Pack** *(3 hook scripts + copy matrix)* | Approved by Tech Founder 2 & delivered | **\$[200]** per client pack |
-| **Tier 2 Launch Execution Pack** *(Tier 1 scope + audience sheet + full campaign trafficking in PAUSED state)* | Passes 10-Point Pre-Launch QA | **\$[450]** per client launch |
-| **Tier 3 Monthly Account Execution** *(Weekly diagnostics, 4 monthly hook/copy briefs, ongoing trafficking, 1 monthly SEO keyword brief)* | Active paid retainer month completed | **\$[750] / month** per assigned client |
-| **Approved Revision / Urgent Hook Swap** *(Beyond initial launch)* | Delivered within 48h SLA & approved | **\$[75]** per hook/copy set |
+| Assigned unit | Acceptance milestone | PHP payout |
+|---|---|---:|
+| A Pack 1 | Founder 2 accepts two local hooks and caption/copy package | ₱600 |
+| A Pack 2 | Founders accept launch copy, targeting and staged local build | ₱1,500 |
+| A Pack 3 | Monthly local creative briefs, staging and weekly inputs accepted | ₱3,000/month |
+| B Tier 1 | Founder 2 accepts three hooks and copy matrix | ₱4,500 |
+| B Tier 2 | Founders accept audience matrix, copy and QA-ready staged launch | ₱10,000 |
+| B Tier 3 | Monthly assigned hook briefs, diagnostics, staging and SEO brief accepted | ₱16,000/month |
+| B extra hook/copy revision set | Separately commissioned in writing and accepted by Founder 2 | ₱2,000/set |
 
-- **Invoicing & Payment Terms:** Contractor submits an itemized invoice on the **1st and 15th** (or monthly on the 1st) of each month referencing Client Codes and completed milestones. Agency pays undisputed invoices within **Net-7 business days** via ACH, Wise, or Stripe Connect.
+A package assignment pays its listed rate once, including its component work. Diagnostic consultations are founder-delivered. Contractor submits an itemized invoice on the 1st and 15th, or monthly on the 1st by agreement, with client codes and accepted milestones. Agency pays undisputed amounts within seven business days by the agreed payment method.
 
-### 5. Least-Privilege Access & Security Rules
-- Contractor will receive **least-privilege Advertiser / Editor access** scoped strictly to assigned client Ad Accounts and Google Ads/Search Console properties.
-- **Multi-Factor Authentication (MFA)** is mandatory on all work accounts.
-- **Zero Password Sharing:** Contractor must never request, store, or transmit raw client login passwords.
-- Upon termination or client offboarding, all platform access will be revoked immediately, and Contractor must purge all locally cached client assets within 48 hours.
+## 5. Confidentiality, access and incidents
 
-### 6. Intellectual Property, Confidentiality & Non-Solicitation
-- **Work Made for Hire & IP Assignment:** All scripts, ad copy, keyword briefs, audience matrices, and work product created under this Agreement are "works made for hire" and are irrevocably assigned to Agency upon creation (for licensing/delivery to Agency's clients). Contractor retains no ownership or portfolio rights without written Agency approval.
-- **Confidentiality (NDA):** Contractor shall hold in strict confidence all client data, ad account performance metrics, CAPI/tracking architectures, pricing margins, and internal Agency SOPs during and for **3 years** following termination.
-- **Non-Solicitation:** During the term of this Agreement and for **12 months** thereafter, Contractor shall not directly or indirectly solicit, contract with, or divert business from any Agency client introduced or serviced under this Agreement.
+Use named accounts with MFA and the approved delivery workspace. Never request client passwords. Keep client materials, personal data and performance records confidential. Restrict working copies to the assignment and use aggregate data for diagnostics.
 
-### 7. Term & Termination
-Either Party may terminate this Agreement upon **14 days' written notice**, or Agency may terminate immediately for breach of confidentiality, unauthorized ad spend activation, or repeated SLA misses. Upon termination, Contractor will be paid pro-rata for all QA-approved deliverables completed prior to the termination date.
+Report suspected exposure, loss or wrong-recipient sharing **immediately** to Founder 1 and the designated privacy contact through the private incident channel. Record discovery time, affected records and recipients, known scope and containment. Preserve evidence securely and assist the controller's investigation. The controller assesses whether notification to the Philippine National Privacy Commission and affected data subjects is required within 72 hours of knowledge or reasonable belief of a notifiable breach. The contractor's internal reporting deadline is immediate. [National Privacy Commission implementing rules, Rule IX](https://privacy.gov.ph/implementing-rules-regulations-data-privacy-act-2012/)
 
----
+## 6. Work product and client relationships
 
-### Signatures
+The contractor assigns to the agency the rights in commissioned scripts, copy, research and briefs for client delivery. Identify pre-existing or third-party material and license terms before use. Portfolio use requires written approval. Confidentiality continues for three years after termination, with continuing protection for personal data as applicable. The agreed client non-solicitation period is twelve months following termination for clients introduced or serviced under this engagement.
 
-| **Agency Representative (Tech Founder 1)** | **Contractor (Digital Marketing Lead)** |
-| :--- | :--- |
-| Name: `[FOUNDER 1 FULL NAME]` | Name: `[CONTRACTOR FULL NAME]` |
-| Title: Co-Founder, Systems & Ad Ops Infra | Title: Digital Marketing Lead (Contractor) |
-| Signature: `___________________________` | Signature: `___________________________` |
-| Date: `_______________________________` | Date: `_______________________________` |
+## 7. Ending an assignment
+
+Either party may terminate with 14 days' written notice. Agency may terminate immediately for confidentiality breach, unauthorized production activity or repeated missed SLAs. Reconcile approved work pro rata, return deliverables, revoke assigned access promptly and confirm deletion of local client copies within 48 hours, subject to authorized evidence preservation.
+
+**Execution fields:** Agency legal name and representative / Contractor legal name / Effective date / Authorized private incident contact / Both signatures and dates.
