@@ -10,7 +10,7 @@
 | Dimension | Tier 1: Video Ad Creative Pack | Tier 2: Creative + Full Ad Ops Launch | Tier 3: Monthly Growth Retainer |
 | :--- | :--- | :--- | :--- |
 | **Engagement Model** | One-Time Project | One-Time Launch Setup | Monthly Recurring Subscription |
-| **Baseline Rate Card (USD)** | **\$1,250** flat | **\$2,750** flat | **\$3,500 / month** *(3-month min recommended)* |
+| **Baseline Rate Card (USD / PHP)** | **\$1,250** *(or PHP equivalent)* | **\$2,750** *(or PHP equivalent)* | **\$3,500 / month** *(or PHP equiv.; 3-mo min)* |
 | **Target Client Profile** | Brands with in-house media buyers needing high-converting video assets ready to upload | Brands launching paid social from scratch or fixing broken tracking & ad account structure | Scaling brands needing continuous creative hook testing, weekly ad optimization, & SEO growth |
 | **Video Ad Deliverables** | 1 Core Concept x **3 Hook Variations** (3 final ads) | 1 Core Concept x **3 Hook Variations** (3 final ads) | **4 New Hook/Concept Variations / month** + winning iteration cuts |
 | **Aspect Ratio Exports** | `9:16` (Reels/Stories/TikTok), `1:1` (Feed), `16:9` (YouTube/In-Stream) — **9 total video files** | `9:16`, `1:1`, `16:9` — **9 total video files** | `9:16`, `1:1`, `16:9` for every monthly concept |
@@ -71,7 +71,7 @@
 
 | Milestone / Action | SLA Window | Responsible Owner(s) | Clock Starts When |
 | :--- | :--- | :--- | :--- |
-| **Onboarding Kickoff & Partner Access Request** | **< 24 hours** (1 business day) | Tech Founder 1 | Stripe checkout + intake form completed |
+| **Onboarding Kickoff & Partner Access Request** | **< 24 hours** (1 business day) | Tech Founder 1 | Payment webhook (`payment.paid`) + intake form completed |
 | **Tracking Audit / Pixel + CAPI Setup (T2/T3)** | **3 business days** | Tech Founder 1 | Partner Access + CMS/DNS access verified |
 | **Hook Angles, Scripts & Copy Matrix** | **2 business days (48 hours)** | Digital Marketing Lead | Intake + raw brand/product assets received |
 | **First Video Cut (`9:16`, `1:1`, `16:9`)** | **4 business days** | Tech Founder 2 | Script approved + raw footage received |
@@ -83,3 +83,33 @@
 
 ### 3.4 Out-of-Scope Change Orders
 Any request falling outside the purchased tier (e.g., full website rebuild from scratch, custom backend ERP integrations, raw studio product photography shoots, or >2 video revision rounds) requires a written Scope Add-On quote approved before work begins.
+
+---
+
+## 4. Unit Economics & Margin Guardrail Formula
+
+Before locking final PHP and USD pricing bands during Pre-Code Validation Step 2 (see [docs/07-TECH-STACK-AND-TOOLING-RESEARCH.md](07-TECH-STACK-AND-TOOLING-RESEARCH.md)), all tiers must satisfy the agency gross margin guardrail:
+
+```text
+Gross Margin ($) = Tier Price - Gateway Fee (incl. 12% VAT) - Contractor Deliverable Payout
+Gross Margin (%) = (Gross Margin ($) / Tier Price) x 100
+```
+
+### 4.1 Gateway Fee Formula (PayMongo / HitPay Local Rails)
+For Philippine domestic payment rails (PayMongo / HitPay), published MDR percentages exclude 12% VAT on the gateway fee:
+```text
+Effective Gateway Fee = (Tier Price x Base_MDR% + Fixed_Fee) x 1.12
+```
+*(For HitPay Payment Links / Invoicing / Recurring Billing, add `+0.2%` to `Base_MDR%` prior to applying `x 1.12`.)*
+
+### 4.2 Baseline Margin Verification Table (USD Reference @ 12% VAT Intl Card vs. Local PHP Rail)
+Using contractor base payouts from [docs/06-CONTRACTOR-ROLE-AGREEMENT.md](06-CONTRACTOR-ROLE-AGREEMENT.md) and a **minimum target Gross Margin of `>= 60%`**:
+
+| Tier | Baseline Price | Payment Rail Example | Gateway Fee *(incl. 12% VAT)* | Contractor Deliverable Payout | Net Gross Margin | Margin % | Guardrail (`>= 60%`) |
+| :--- | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
+| **Tier 1** *(Creative Pack)* | **\$1,250** | Intl Card (~4.02% + \$0.25) x 1.12 | ~\$56.56 | \$200 *(Creative Strategy Pack)* | **\$993.44** | **79.5%** | **PASS** |
+| **Tier 1** *(PHP Equivalent)* | **₱70,000** *(est.)* | PayMongo QR Ph (~1.34% x 1.12 = 1.50%) | ~₱1,050.56 | ~₱11,200 *(equiv.)* | **₱57,749** | **82.5%** | **PASS** |
+| **Tier 2** *(Creative + Launch)* | **\$2,750** | Intl Card (~4.02% + \$0.25) x 1.12 | ~\$124.10 | \$450 *(Launch Execution Pack)* | **\$2,175.90** | **79.1%** | **PASS** |
+| **Tier 3** *(Monthly Retainer)* | **\$3,500 / mo** | Stripe / Intl Card (~2.9%–4.02%) | ~\$101.80–\$157.86 | \$750 / mo *(Monthly Execution)* | **\$2,592–\$2,648** | **74.1%–75.7%** | **PASS** |
+
+*Founder Rule:* Never discount a tier below a **60% gross margin floor** after gateway fees (including 12% VAT), contractor deliverable payouts, and server/GTM hosting overhead.

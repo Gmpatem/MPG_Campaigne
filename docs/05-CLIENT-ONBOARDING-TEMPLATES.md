@@ -1,7 +1,34 @@
 # 05 — Client Onboarding Templates & Tier 1 DIY Guide
 
 **Classification:** Client-Facing Deliverables  
-**Usage:** Share sections 1, 2, and 3 (for Tier 1) directly with clients via the Client Portal or onboarding email. Contains zero internal pricing margins, contractor terms, or system secrets.
+**Usage:** Share Sections 1, 2, and 3 (for Tier 1) directly with clients via the Client Portal or onboarding email. Before sending, ensure Tech Founder 1 has populated the Agency Master Identifiers Block below. Contains zero internal pricing margins, contractor terms, or system secrets.
+
+---
+
+## 0. Agency Master Identifiers & Workspace Template
+
+Populate these agency-owned identifiers once during Pre-Code Validation Step 3 (see [docs/07-TECH-STACK-AND-TOOLING-RESEARCH.md](07-TECH-STACK-AND-TOOLING-RESEARCH.md)) so every client receives ready-to-use partner IDs:
+
+| Identifier / Asset | Master Value *(Fill Once Registered)* | Where Used |
+| :--- | :--- | :--- |
+| **Agency Meta Business Portfolio ID** | `[AGENCY_META_PARTNER_BM_ID]` | Section 2.1 (Meta Partner Access) |
+| **Agency Google Ads MCC ID** | `[AGENCY_GOOGLE_MCC_ID]` *(e.g., `123-456-7890`)* | Section 2.2 (Google Ads Manager Link) |
+| **Agency GTM / GA4 / GSC Ops Email** | `[AGENCY_OPS_GOOGLE_EMAIL]` | Section 2.3 (GTM, GA4, Search Console) |
+| **Client Workspace Drive Template (`_CLIENT_TEMPLATE`)** | `[GDRIVE_CLIENT_TEMPLATE_URL]` | Duplicated per client as `engagements.external_workspace_url` |
+
+### Standard `_CLIENT_TEMPLATE` Google Drive Structure
+Each onboarded client receives a scoped clone of `_CLIENT_TEMPLATE` containing:
+```text
+[CLIENT_CODE]_[COMPANY_NAME]/
+├── 01_Intake_and_Brand_Assets/      # Logos, fonts, brand guidelines, compliance notes
+├── 02_Raw_Footage_and_Product/      # Client raw UGC, B-roll, product photography
+├── 03_Hook_Scripts_and_Copy/        # 3 hook scripts + primary text/headline matrix + UTMs
+├── 04_Final_Exports/
+│   ├── 9x16_Reels_Stories_TikTok/   # Vertical exports (1080x1920)
+│   ├── 1x1_Feed/                    # Square exports (1080x1080)
+│   └── 16x9_Landscape_YouTube/      # Horizontal exports (1920x1080)
+└── 05_SEO_and_Keyword_Briefs/       # Tier 3 technical audit summaries & on-page briefs
+```
 
 ---
 
@@ -53,7 +80,7 @@ Complete this intake form immediately after checkout so our team can begin setup
 1. Open [business.facebook.com/settings](https://business.facebook.com/settings) and select your brand's **Business Portfolio**.
 2. In the left sidebar, click **Users > Partners**.
 3. Click **Add** -> **Give a partner access to your assets**.
-4. Enter the **MPG_Campaigne Partner Business ID**: `[INSERT_AGENCY_META_PARTNER_BM_ID]` and click **Next**.
+4. Enter the **MPG_Campaigne Partner Business ID**: `[AGENCY_META_PARTNER_BM_ID]` and click **Next**.
 5. Assign access to **all five** required asset types below:
    - **Pages:** Select your Facebook Page -> toggle **Content**, **Community activity**, **Ads**, and **Insights** (or Full Control if managing domain/lead forms).
    - **Ad Accounts:** Select your primary Ad Account -> toggle **Manage campaigns** and **View performance** (we do not need Finance/Billing admin; keep your own card attached).
@@ -65,12 +92,12 @@ Complete this intake form immediately after checkout so our team can begin setup
 ### 2.2 Granting Google Ads MCC (Manager Account) Access
 1. Sign in to [ads.google.com](https://ads.google.com) and locate your **10-digit Customer ID** in the top-right corner (format: `123-456-7890`).
 2. Send your 10-digit Customer ID to your onboarding contact (do **not** send login credentials).
-3. MPG_Campaigne will initiate a Manager Link Request from our Google Ads MCC (`[INSERT_AGENCY_MCC_ID]`).
+3. MPG_Campaigne will initiate a Manager Link Request from our Google Ads MCC (`[AGENCY_GOOGLE_MCC_ID]`).
 4. In your Google Ads account, go to **Admin > Access and security > Managers** tab.
 5. Locate the pending request from **MPG_Campaigne MCC** and click **Accept**.
 
 ### 2.3 Granting Google Analytics 4, Tag Manager & Search Console Access *(Tier 2 & Tier 3)*
-Add `[INSERT_AGENCY_OPS_EMAIL]` as a user on each tool below (no passwords needed):
+Add `[AGENCY_OPS_GOOGLE_EMAIL]` as a user on each tool below (no passwords needed):
 - **Google Tag Manager (GTM):** `Admin > User Management > +` -> **Publish** permission on your Web/Server container.
 - **Google Analytics 4 (GA4):** `Admin > Property Access Management > +` -> **Editor** role.
 - **Google Search Console (Tier 3 SEO):** `Settings > Users and permissions > Add user` -> **Full** permission on your Domain property.
